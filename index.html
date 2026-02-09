@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fest Help Desk</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background-mesh"></div>
+    <div class="particles" id="particles-js"></div>
+
+
+    <main>
+        <div class="hero-section">
+            <img src="logo.png" alt="SASI Logo" class="header-logo">
+            <h1>CIC <span class="highlight">NEXUS</span>: <span class="subtitle">The Help Desk</span></h1>
+        </div>
+        <!-- Map Container -->
+        <section class="map-section glass">
+            <div id="map"></div>
+            <button class="fab" id="current-location-btn" aria-label="Current Location">
+                <i class="fas fa-location-crosshairs"></i>
+            </button>
+        </section>
+
+        <!-- Department Grid -->
+        <section class="departments-container">
+            <h2>Departments and Locations</h2>
+            <div class="department-grid" id="dept-grid">
+                <!-- Cards injected by JS -->
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Leaflet Routing Machine -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+
+    <!-- Particle.js (Optional, simplistic version or external lib can be used, using simple CSS overlay for now) -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
